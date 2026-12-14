@@ -5,4 +5,4 @@ unzip -o awscliv2.zip
 sudo ./aws/install
 
 # Install Radare2
-sudo apt update && apt install -y radare2
+sudo apt update && sudo apt install -y radare2
